@@ -1,4 +1,10 @@
 {
-  "name": "yinzhoux",
-  "install": "bash .cursor/install.sh"
+  "name": "weizhi",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "dev",
+      "command": "npm run dev"
+    }
+  ]
 }
